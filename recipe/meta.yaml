@@ -3,7 +3,7 @@
 
 package:
   name: r-lmesplines
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac866696acd2df0c672aa982014a6d86a938b9284acc3501f7f0322ef186586c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
